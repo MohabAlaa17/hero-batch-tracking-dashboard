@@ -47,6 +47,10 @@ Without structured tracking, warehouse teams may face difficulties in identifyin
 - Quarantine Period Tracking
 - Release Delay Identification
 
+ 📸 Dashboard Preview
+
+![Batch Tracking Dashboard](batch-tracking-dashboard.png)
+
 💡 Business Value
 
 The dashboard provides better visibility into batch status and warehouse movements, helping operations teams identify delayed releases, monitor overdue batches, and support more effective inventory follow-up.
