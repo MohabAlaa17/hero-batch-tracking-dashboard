@@ -49,7 +49,7 @@ Without structured tracking, warehouse teams may face difficulties in identifyin
 
  📸 Dashboard Preview
 
-![Batch Tracking Dashboard](Batch Tracking Dashboard.png)
+![Batch Tracking Dashboard](Batch%20Tracking%20Dashboard.png)
 
 💡 Business Value
 
